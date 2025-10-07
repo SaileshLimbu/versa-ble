@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "573773104457",
+    "project_id": "versa-955fa",
+    "storage_bucket": "versa-955fa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:573773104457:android:fa4155b7dc6c1ad2b4c698",
+        "android_client_info": {
+          "package_name": "com.powersoft.versabluetoothdevice"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAM5VA8yzZhZFlcHeT9FktymydX1BHMT7Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

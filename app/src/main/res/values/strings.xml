@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Versa Bluetooth Device</string>
+    <string name="str_login">Login</string>
+    <string name="str_search_for_devices">Search for Devices</string>
+</resources>
