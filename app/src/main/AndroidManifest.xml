@@ -22,10 +22,10 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.VersaBluetoothDevice">
         <activity
-            android:name=".presentation.ui.LoginActivity"
+            android:name=".presentation.ui.MainActivity"
             android:exported="false" />
         <activity
-            android:name=".presentation.ui.MainActivity"
+            android:name=".presentation.ui.LoginActivity"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
